@@ -2,7 +2,7 @@
 
 # <img src="https://user-images.githubusercontent.com/9198668/94669905-76292700-0344-11eb-8794-8902b5dde6e8.png" alt="Start" title="Start" xwidth="100" height="15" />  Start
 * [Home][Home]
-* [TIOF's Principles][Principles]
+* [TIOF's Principles [>TIOF]][Principles]
 * [Events][Events]
 * [Roadmap][Roadmap]
 * [FAQ][FAQ]
@@ -24,7 +24,7 @@
 * [::Bridge][Bridge]
 
 # <img src="https://user-images.githubusercontent.com/9198668/94669909-775a5400-0344-11eb-87dc-2d8473ab44a4.png" alt="Policies" title="Policies" xwidth="100" height="15" /> Policies
-* [Code of Conduct][CodeOfConduct]
+* [Code of Conduct [>TIOF]][CodeOfConduct]
 * [Data & Privacy][Data & Privacy]
 
 

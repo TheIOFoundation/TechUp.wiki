@@ -24,15 +24,19 @@ In short, TechUp is a convergence project between tech capacity building and tec
 ## Types
 ### TechUp::Learn
 Hands-on workshops where participants learn Tech-oriented topics under the umbrella of Human and Digital Rights.
+[More info](https://github.com/TheIOFoundation/TechUp/wiki/Learn)
 
 ### TechUp::Bridge
 Events where Civil Society meets the Tech Community and explore together their current and future needs in the technological realm.
+[More info](https://github.com/TheIOFoundation/TechUp/wiki/Bridge)
 
 ### TechUp::Run
 Events where identified small challenges from past TechUp::Bridges will be addressed by the local Tech Community.
+[More info](https://github.com/TheIOFoundation/TechUp/wiki/Run)
 
 ### TechUp::Assembly
 A multi-stakeholder event to convene and build actual solutions to address subjects shaping digital spaces such as Digital Rights, BHR or Internet Governance.
+[More info](https://github.com/TheIOFoundation/TechUp/wiki/Assembly)
 
 # Events
 The IO Foundation regularly organizes TechUp sessions and participates in international fora where the organization puts forward its advocacy and engages with all stakeholders. 
@@ -48,14 +52,7 @@ A Credits page is under development.
 <a href="#top">Back to top</a>
 
 # Attributions
-
-The following resources have been used across TIOF's projects.
-
-- <div>Icons made by <a href="https://www.flaticon.com/authors/eucalyp" title="Eucalyp">Eucalyp</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>.</div>
-- <div>Icons made by <a href="https://fontawesome.com/" title="Font Awesome">Font Awesome</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>.</div>
-- <div>Icons made by <a href="https://www.flaticon.com/authors/pixel-perfect" title="Pixel perfect">Pixel perfect</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>.</div>
-- <div>Images by <a href="https://unsplash.com/" title="Unsplash">Unsplash</a>.</div>
-- <div><a href="https://material.io/resources/icons/?style=baseline">Material Icons</a> by Google.</div>
+[Resources used across TIOF's projects.](https://github.com/TheIOFoundation/TIOF/wiki)
 
 <a href="#top">Back to top</a>
 

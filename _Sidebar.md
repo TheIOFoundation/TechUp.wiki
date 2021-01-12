@@ -34,8 +34,6 @@
 [Roadmap]: https://github.com/TheIOFoundation/TechUp/wiki/Roadmap
 [FAQ]: https://github.com/TheIOFoundation/TechUp/wiki/FAQ
 
-
-
 [GeneralConsiderations]: https://github.com/TheIOFoundation/TechUp/wiki/General-Considerations
 [Programmers]: https://github.com/TheIOFoundation/TechUp/wiki/Programmers
 [CivicTech]: https://github.com/TheIOFoundation/TechUp/wiki/Civic-Tech
@@ -44,18 +42,10 @@
 [Corporate]: https://github.com/TheIOFoundation/TechUp/wiki/Corporate
 [Governments]: https://github.com/TheIOFoundation/TechUp/wiki/Governments
 
-
-[AboutStrategic]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#strategic
-[UDDR]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#universal-declaration-of-digital-rights
-[NFDR]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#national-framework-on-digital-rights
-[BiT]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#business-and-human-rights-in-tech
-
-[AboutEngagement]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#engagement
-[TU]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#techup
-
-[AboutAwareness]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#awareness
-[PLD]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#project-lockdown
-[StagePlay]: https://github.com/TheIOFoundation/TIOF/wiki/Projects#stage-play
+[Run]: https://github.com/TheIOFoundation/TechUp/wiki/Run
+[Assembly]: https://github.com/TheIOFoundation/TechUp/wiki/Assembly
+[Learn]: https://github.com/TheIOFoundation/TechUp/wiki/Learn
+[Bridge]: https://github.com/TheIOFoundation/TechUp/wiki/Bridge
 
 [CodeOfConduct]: https://github.com/TheIOFoundation/TIOF/wiki/Code-of-Conduct
 [Data & Privacy]: https://github.com/TheIOFoundation/TIOF/wiki/Policies#data--privacy

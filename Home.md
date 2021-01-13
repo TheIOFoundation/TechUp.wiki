@@ -21,7 +21,7 @@
 
 <a href="#top">Back to top</a>
 
-## Types
+## Type of sessions
 ### TechUp::Learn
 Hands-on workshops where participants learn Tech-oriented topics under the umbrella of Human and Digital Rights.
 [More info](https://github.com/TheIOFoundation/TechUp/wiki/Learn)

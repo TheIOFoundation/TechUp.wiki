@@ -24,8 +24,10 @@
 * [::Bridge][Bridge]
 
 # <img src="https://user-images.githubusercontent.com/9198668/94669909-775a5400-0344-11eb-87dc-2d8473ab44a4.png" alt="Policies" title="Policies" xwidth="100" height="15" /> Policies
-* [Code of Conduct [>TIOF]][CodeOfConduct]
-* [Data & Privacy][Data & Privacy]
+* [Summary][PoliciesSummary]
+* [Code of Conduct [>TIOF]][PoliciesCodeOfConduct]
+* [Data & Privacy [>TIOF]][PoliciesDataPrivacy]
+* [Media [>TIOF]][PoliciesMedia]
 
 
 [Home]: https://github.com/TheIOFoundation/TechUp/wiki
@@ -47,6 +49,7 @@
 [Learn]: https://github.com/TheIOFoundation/TechUp/wiki/Learn
 [Bridge]: https://github.com/TheIOFoundation/TechUp/wiki/Bridge
 
-[CodeOfConduct]: https://github.com/TheIOFoundation/TIOF/wiki/Code-of-Conduct
-[Data & Privacy]: https://github.com/TheIOFoundation/TIOF/wiki/Policies#data--privacy
-[Media]: https://github.com/TheIOFoundation/TIOF/wiki/Media-Policy
+[PoliciesSummary]: https://github.com/TheIOFoundation/TechUp/wiki/Policies
+[PoliciesCodeOfConduct]: https://github.com/TheIOFoundation/TIOF/wiki/Code-of-Conduct
+[PoliciesDataPrivacy]: https://github.com/TheIOFoundation/TIOF/wiki/Data-&-Privacy-Policy
+[PoliciesMedia]: https://github.com/TheIOFoundation/TIOF/wiki/Media-Policy

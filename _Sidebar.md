@@ -6,6 +6,8 @@
 * [Events][Events]
 * [Roadmap][Roadmap]
 * [FAQ][FAQ]
+* [Media Kit][MediaKit]
+
 
 # <img src="https://user-images.githubusercontent.com/9198668/100748587-75813f80-341e-11eb-8c03-7e5c89d311be.png" alt="Start" title="Dev Guidelines" xwidth="100" height="15" />  How to participate
 * [General considerations][GeneralConsiderations]
@@ -35,6 +37,7 @@
 [Events]: https://github.com/TheIOFoundation/TechUp/Events
 [Roadmap]: https://github.com/TheIOFoundation/TechUp/wiki/Roadmap
 [FAQ]: https://github.com/TheIOFoundation/TechUp/wiki/FAQ
+[MediaKit]: https://github.com/TheIOFoundation/TechUp/wiki/Media-Kit
 
 [GeneralConsiderations]: https://github.com/TheIOFoundation/TechUp/wiki/General-Considerations
 [Programmers]: https://github.com/TheIOFoundation/TechUp/wiki/Programmers

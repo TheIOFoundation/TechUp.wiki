@@ -30,7 +30,7 @@
 * [Code of Conduct [>TIOF]][PoliciesCodeOfConduct]
 * [Data & Privacy [>TIOF]][PoliciesDataPrivacy]
 * [Media [>TIOF]][PoliciesMedia]
-
+* [Security [>TIOF]][PoliciesSecurity]
 
 [Home]: https://github.com/TheIOFoundation/TechUp/wiki
 [Principles]: https://github.com/TheIOFoundation/TIOF/TIOF-Principles
@@ -56,3 +56,4 @@
 [PoliciesCodeOfConduct]: https://github.com/TheIOFoundation/TIOF/wiki/Code-of-Conduct
 [PoliciesDataPrivacy]: https://github.com/TheIOFoundation/TIOF/wiki/Data-&-Privacy-Policy
 [PoliciesMedia]: https://github.com/TheIOFoundation/TIOF/wiki/Media-Policy
+[PoliciesSecurity]: https://github.com/TheIOFoundation/TIOF/wiki/Security-Policy

@@ -49,3 +49,4 @@
 
 [CodeOfConduct]: https://github.com/TheIOFoundation/TIOF/wiki/Code-of-Conduct
 [Data & Privacy]: https://github.com/TheIOFoundation/TIOF/wiki/Policies#data--privacy
+[Media]: https://github.com/TheIOFoundation/TIOF/wiki/Media-Policy

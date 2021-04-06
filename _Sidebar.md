@@ -67,6 +67,10 @@
 [ImpactAcademia]: https://github.com/TheIOFoundation/TechUp/wiki/Impact---Academia
 [ImpactGovernments]: https://github.com/TheIOFoundation/TechUp/wiki/Impact---Governments
 
+[Reception]: https://github.com/TheIOFoundation/TechUp/wiki/Reception
+[Lounge]: https://github.com/TheIOFoundation/TechUp/wiki/Lounge
+[Sessions]: https://github.com/TheIOFoundation/TechUp/wiki/Sessions
+[Arena]: https://github.com/TheIOFoundation/TechUp/wiki/Arena
 
 [Run]: https://github.com/TheIOFoundation/TechUp/wiki/Run
 [Assembly]: https://github.com/TheIOFoundation/TechUp/wiki/Assembly

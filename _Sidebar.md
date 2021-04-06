@@ -26,6 +26,11 @@
 * [Academia][ImpactAcademia]
 * [Governments][ImpactGovernments]
 
+# <img src="https://user-images.githubusercontent.com/9198668/100782824-f143b200-3447-11eb-9eb1-c4dcf06b83d7.jpg" alt="Funnels" title="Funnels" xwidth="100" height="15" /> Activities
+* [Capacity Building][CapacityBuilding]
+* [OS Projects][OSProjects]
+
+
 # <img src="https://user-images.githubusercontent.com/9198668/100782824-f143b200-3447-11eb-9eb1-c4dcf06b83d7.jpg" alt="Funnels" title="Funnels" xwidth="100" height="15" /> Event Spaces
 * [Reception][Reception]
 * [Lounge][Lounge]
@@ -66,6 +71,9 @@
 [ImpactCorporate]: https://github.com/TheIOFoundation/TechUp/wiki/Impact---Corporate
 [ImpactAcademia]: https://github.com/TheIOFoundation/TechUp/wiki/Impact---Academia
 [ImpactGovernments]: https://github.com/TheIOFoundation/TechUp/wiki/Impact---Governments
+
+[CapacityBuilding]: https://github.com/TheIOFoundation/TechUp/wiki/Capacity-Building
+[OSProjects]: https://github.com/TheIOFoundation/TechUp/wiki/Open-Source-Projects
 
 [Reception]: https://github.com/TheIOFoundation/TechUp/wiki/Reception
 [Lounge]: https://github.com/TheIOFoundation/TechUp/wiki/Lounge

@@ -26,6 +26,12 @@
 * [Academia][ImpactAcademia]
 * [Governments][ImpactGovernments]
 
+# <img src="https://user-images.githubusercontent.com/9198668/100782824-f143b200-3447-11eb-9eb1-c4dcf06b83d7.jpg" alt="Funnels" title="Funnels" xwidth="100" height="15" /> Event Spaces
+* [Reception][Reception]
+* [Lounge][Lounge]
+* [Sessions][Sessions]
+* [Arena][Arena]
+
 # <img src="https://user-images.githubusercontent.com/9198668/100782824-f143b200-3447-11eb-9eb1-c4dcf06b83d7.jpg" alt="Funnels" title="Funnels" xwidth="100" height="15" /> Type of sessions
 * [::Run][Run]
 * [::Assembly][Assembly]

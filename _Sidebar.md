@@ -55,11 +55,11 @@
 [Corporate]: https://github.com/TheIOFoundation/TechUp/wiki/Corporate
 [Governments]: https://github.com/TheIOFoundation/TechUp/wiki/Governments
 
-[ImpactCitizen]: https://github.com/TheIOFoundation/TechUp/wiki/Impact-Citizen
-[ImpactProgrammer]: https://github.com/TheIOFoundation/TechUp/wiki/Impact-Programmer
-[ImpactCorporate]: https://github.com/TheIOFoundation/TechUp/wiki/Impact-Corporate
-[ImpactAcademia]: https://github.com/TheIOFoundation/TechUp/wiki/Impact-Academia
-[ImpactGovernments]: https://github.com/TheIOFoundation/TechUp/wiki/Impact-Governments
+[ImpactCitizen]: https://github.com/TheIOFoundation/TechUp/wiki/Impact---Citizen
+[ImpactProgrammer]: https://github.com/TheIOFoundation/TechUp/wiki/Impact---Programmer
+[ImpactCorporate]: https://github.com/TheIOFoundation/TechUp/wiki/Impact---Corporate
+[ImpactAcademia]: https://github.com/TheIOFoundation/TechUp/wiki/Impact---Academia
+[ImpactGovernments]: https://github.com/TheIOFoundation/TechUp/wiki/Impact---Governments
 
 
 [Run]: https://github.com/TheIOFoundation/TechUp/wiki/Run

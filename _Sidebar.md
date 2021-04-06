@@ -11,6 +11,7 @@
 
 # <img src="https://user-images.githubusercontent.com/9198668/100748587-75813f80-341e-11eb-8c03-7e5c89d311be.png" alt="Start" title="Dev Guidelines" xwidth="100" height="15" />  How to participate
 * [General considerations][GeneralConsiderations]
+* [Participants][Participants]
 * [Programmers][Programmers]
 * [Civic Tech][CivicTech]
 * [Civil Society][CivilSociety]
@@ -40,6 +41,7 @@
 [MediaKit]: https://github.com/TheIOFoundation/TechUp/wiki/Media-Kit
 
 [GeneralConsiderations]: https://github.com/TheIOFoundation/TechUp/wiki/General-Considerations
+[Participants]: https://github.com/TheIOFoundation/TechUp/wiki/Participants
 [Programmers]: https://github.com/TheIOFoundation/TechUp/wiki/Programmers
 [CivicTech]: https://github.com/TheIOFoundation/TechUp/wiki/Civic-Tech
 [CivilSociety]: https://github.com/TheIOFoundation/TechUp/wiki/Civil-Society

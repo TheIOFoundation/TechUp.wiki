@@ -22,7 +22,7 @@
 # <img src="https://user-images.githubusercontent.com/9198668/100782824-f143b200-3447-11eb-9eb1-c4dcf06b83d7.jpg" alt="Funnels" title="Funnels" xwidth="100" height="15" /> Impact
 * [Citizen][ImpactCitizen]
 * [Programmer][ImpactProgrammer]
-* [Corporate][ImpactCorporateLearn]
+* [Corporate][ImpactCorporate]
 * [Academia][ImpactAcademia]
 * [Governments][ImpactGovernments]
 
@@ -54,6 +54,13 @@
 [Academia]: https://github.com/TheIOFoundation/TechUp/wiki/Academia
 [Corporate]: https://github.com/TheIOFoundation/TechUp/wiki/Corporate
 [Governments]: https://github.com/TheIOFoundation/TechUp/wiki/Governments
+
+[ImpactCitizen]: https://github.com/TheIOFoundation/TechUp/wiki/Impact-Citizen
+[ImpactProgrammer]: https://github.com/TheIOFoundation/TechUp/wiki/Impact-Programmer
+[ImpactCorporate]: https://github.com/TheIOFoundation/TechUp/wiki/Impact-Corporate
+[ImpactAcademia]: https://github.com/TheIOFoundation/TechUp/wiki/Impact-Academia
+[ImpactGovernments]: https://github.com/TheIOFoundation/TechUp/wiki/Impact-Governments
+
 
 [Run]: https://github.com/TheIOFoundation/TechUp/wiki/Run
 [Assembly]: https://github.com/TheIOFoundation/TechUp/wiki/Assembly

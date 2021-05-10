@@ -4,4 +4,4 @@
 
 
 
-# Registering an Open Source project
+# Proposing an Open Source project

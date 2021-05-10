@@ -7,12 +7,10 @@
 # Focus areas
 
 
-Types of sessions
-
 Tech Skills
 
 
 Soft Skills
 
 
-Mapping
+Ecosystem Mapping

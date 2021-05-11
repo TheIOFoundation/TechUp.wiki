@@ -1,13 +1,15 @@
 <a id="top"></a>
-![logo](https://user-images.githubusercontent.com/9198668/103220584-8fe60480-495b-11eb-91c8-80ccb27aef16.png)
+![logo](http://TIOF.Click/TUWikiHeader)
 
 ## NOTE: Welcome to the TechUp wiki! This section will be used for technical reference on TIOF's TechUp project and is currently a work in progress.
 
 
 # What kind of world do you want to code in?
 
-
 # Table of Contents
+<details>
+  <summary>Expand / Collapse</summary>
+  
 1. [About TechUp](#About-TechUp)
 2. [Types](#types)
    - [TechUp::Learn](#techup::learn)
@@ -17,6 +19,11 @@
 3. [Events](#Events)
 4. [Engaged Individuals](#Engaged-Individuals)
 5. [Attributions](#Attributions)
+
+</details>
+
+
+
 
 ***
 

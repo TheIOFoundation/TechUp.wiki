@@ -1,48 +1,31 @@
 
-
 <table>
  <tr>
-  <td><sub><b>Quickbar [?]</b></sub></td> 
+  <td><b>Quickbar [<a href="http://TIOF.Click/TURepoQuickbar">?</a>]</b></td> 
  </tr> 
-  <tr xalign="center">
-    <td>
-<sub>Project Status: Beta [?]</sub>
+  <tr>
+    <td  valign="baseline">
+<img src="https://img.shields.io/static/v1?label=Project%20Status%3A&message=Beta&color=purple" />
 	</td>      
 	<td align="center">
-	    <sub>[Website](https://TIOF.Click/TUWeb)</sub>
+<a href="https://TIOF.Click/TUWeb"><img src="https://img.shields.io/static/v1?label=Website&message=https%3A%2F%2FProjectLockdown.world&color=blue" /></a>
 	</td>  	
 	<td align="center">
-	    <sub>OVIO [?]</sub>
+<a href="https://TIOF.Click/TUOvio"><img src="https://img.shields.io/static/v1?label=OVIO%20Profile&message=%20&color=orange" /></a>
 	</td>  	
 	<td>
-	    [![GitHub issues](https://img.shields.io/badge/Summon%20Label-TIOF%20TechUp-red)](https://github.com/search?q=label%3A%22Summon%3A+TIOF+TechUp%22)
-	</td>  	
+<a href="https://github.com/search?q=label%3A%22Summon%3A+TIOF+TechUp%22"><img src="https://img.shields.io/badge/Summon%20Label-TIOF%20TechUp-red"> </a></td> 
 	<td>
-	    <sub>Project Running Status: BetterU [?]</sub>
-	</td>  
+	    <a href="http://TIOF.Click/PLDMonitor"><img src="https://img.shields.io/static/v1?label=Running%20Status%3A&message=WIP&color=cyan" /></a>
+	</td>
      </tr>
  <tr>
-  <td><sub><b>Share:</b></sub></td> 
+	 <td xalign="right" colspan="5">
+<a href="http://TIOF.Click/TUTwitterPost"><img src="https://img.shields.io/twitter/url?style=social&url=https%3A%2F%2Fgithub.com%2FTheIOFoundation%2FTechUp%2F" /></a>
+	</td>
  </tr>   
  </table>
 
-[![GitHub issues](https://img.shields.io/badge/Summon%20Label-TIOF%20TechUp-red)](https://github.com/search?q=label%3A%22Summon%3A+TIOF+TechUp%22)
 
+<a href="http://TIOF.Click/PLDMonitor"><img src="https://img.shields.io/static/v1?label=Running%20Status%3A&message=WIP&color=cyan" /></a>
 
-<sub><b>Quickbar [?]</b>
-| [![GitHub issues](https://img.shields.io/badge/Summon%20Label-TIOF%20TechUp-red)](https://github.com/search?q=label%3A%22Summon%3A+TIOF+TechUp%22) |  |
-|--|--|
-| Share | [![Twitter](https://img.shields.io/twitter/url?style=social&url=https%3A%2F%2Fgithub.com%2FTheIOFoundation%2FTechUp%2F)](https://twitter.com/intent/tweet?text=Wow:&url=https%3A%2F%2Fgithub.com%2FTheIOFoundation%2FTechUp%2F) |
-
-
-
-<table>
- <tr>
-     <td>
-     [![GitHub issues](https://img.shields.io/badge/Summon%20Label-TIOF%20TechUp-red)](https://github.com/search?q=label%3A%22Summon%3A+TIOF+TechUp%22)
-     </td>  	
- </tr>
- <tr>
-     <td><sub><b>Share:</b></sub></td> 
- </tr>
-</table>

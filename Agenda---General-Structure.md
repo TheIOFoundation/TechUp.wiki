@@ -15,29 +15,103 @@ Tags: public speaking, soft skills, capacity building
 checkpoint
 Tags: digital technologies, cloud, computing
 
+Plenary, Project Pitch
 
 
-Welcome Session [Asia + Pacific]
 
-Welcome Session [Africa + Europe]
+## Welcome Session [Asia + Pacific] / [Africa + Europe] / [Americas]
 
-Welcome Session [Americas]
-
-
-Welcome remarks for Asia + Pacific from TIOF CEO & Founder, followed by pitches from our featured open source projects.
+### Description
+Welcome remarks for the Asia + Pacific / Africa + Europe / Americas region, followed by pitches from our featured open source projects.
 
 Agenda:
 * Welcome!
-* TechUp and weekend activities
 * How to move around TechUp
+* TechUp and weekend activities
 * Announcements
 * Project Pitches
+
+###Tags
+* Plenary
+* Project Pitch
+* OSS
+
+## Sprint Rendez-vous
+
+###Description
+Visit the Booths area to find a project you'd like to support and talk to the team.
+
+### Tags
+* Sprint
+* OSS
+
+
+## Capacity building sessions
+### Description
+
+### Tags
+* Capacity building
+* Hard Skills / Soft Skills / Ecosystem Mapping
+
+
+## TIOF Internal sessions
+### Description
+
+### Tags
+* Capacity building
+* TIOF
+
+
+## Launch sessions
+### Description
+
+The {ORGANIZATION} presents its {CONCEPT}
+
+### Tags
+* Launch
+* TIOF / {ORGANIZATION}
+
+
+
+DCDR State of the Art
+### Description
+
+Join us to learn about The IO Foundation's advocacy progress and get updated on related news from all over the digital world.
+
+### Tags
+* News & Updates
+* TIOF
+
+
+
+## Community Support
+### Description
+
+Do you have a technical question? Are you looking for some technical support? Come find us on the Lounge and we'll try to help you.
+
+### Tags
+* Q&A
+* TIOF
+
 
 
 Checkpoint  [Asia + Pacific]
 Checkpoint  [Africa + Europe]
 Checkpoint  [Americas]
 
+###Description
+Welcome remarks for the Asia + Pacific / Africa + Europe / Americas region, followed by pitches from our featured open source projects.
+
+Agenda:
+* Welcome!
+* How to move around TechUp
+* TechUp and weekend activities
+* Announcements
+* Project Pitches
+
+###Tags
+* Plenary
+* Project Pitch
 
 
 Event progress report and updates

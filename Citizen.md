@@ -3,4 +3,4 @@
 
 ## NOTE: Welcome to the TechUp wiki! This section will be used for technical reference on TIOF's TechUp project and is currently a work in progress.
 
-Increasing the level of awareness for citizens about their rights in the digital world.
+Citizens get to better understand their role in advocating for Digital Rights.

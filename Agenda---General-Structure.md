@@ -2,7 +2,12 @@
 ![logo](http://TIOF.Click/TUWikiHeader)
 ***
 
+# Abstract
+This document provides the necessary information to define each of the sessions through a TechUp event.
+
+
 ## Welcome Session [Asia + Pacific] / [Africa + Europe] / [Americas]
+### Objectives
 
 ### Description
 Welcome remarks for the Asia + Pacific / Africa + Europe / Americas region, followed by pitches from our featured open source projects.

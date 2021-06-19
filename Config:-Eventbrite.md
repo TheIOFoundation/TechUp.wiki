@@ -5,10 +5,8 @@
 # Abstract
 
 
-http://TIOF.Click/TUAppConfig#gid=2140777550
-
 # Configuration Settings
-
+http://TIOF.Click/TUAppConfig#gid=2140777550
 
 
 

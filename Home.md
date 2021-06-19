@@ -1,6 +1,5 @@
 <a id="top"></a>
 ![logo](http://TIOF.Click/TUWikiHeader)
-***
 
 ## NOTE: Welcome to the TechUp wiki! This section will be used for technical reference on TIOF's TechUp project and is currently a work in progress.
 

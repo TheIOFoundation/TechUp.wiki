@@ -1,65 +1,84 @@
 <a id="top"></a>
-![logo](https://user-images.githubusercontent.com/9198668/103220584-8fe60480-495b-11eb-91c8-80ccb27aef16.png)
+![logo](http://TIOF.Click/TUWikiHeader)
 
-## NOTE: Welcome to the TechUp wiki! This section will be used for technical reference on TIOF's TechUp project and is currently a work in progress.
 
-TechUp offers free capacity-building sessions to anyone interested in learning new skills.
 
-# Areas of focus
+# Table of Contents
 <details>
-  <summary>Click to expand!</summary>
-  
-  1. Soft Skills
-       * Public Speaking
-       * Leadership
-       * CFP Writing
-       * Presentations
-       * Negotiation
-       * Conflict Resolution
-       * Design Thinking
+  <summary>Expand / Collapse </summary>
 
-  2. Technology
-         * Programming Languages
-         * DLTs
-         * DAGs
-         * DAPPS  
-         * Platforms
-         * DevOps  
-         * Security  
-         * Accessibility  
-         * Product Management  
-         * Git
+&nbsp;
 
-  3. Standards
-           * Git
-           * W3C  
-           * ODI  
-           * SCHEMA  
-           * ITU  
-           * ISO  
-           * IETF  
-           * ICANN?  
-           * Accessibility  
-           * Documentation
-  
- 4. Policy
-     * Internet Governance
-     * Governing structures
-     * "Smart Communities" (CAAS)
-     * Data Privacy
- 
- 5. Ecosystem Mapping
-     * 
+1. [Introduction](#introduction)
+   - [Definitions](#definitions)
+   - [About this document](#about-this-document)
+   - [Scope](#scope)
+2. [TechUp Capacity Building sessions](#Themes-and-Topics)
+   - [Proposing a session](#name)
+   - [Proposing a theme or topic](#name)
+3. [Themes and Topics](#Themes-and-Topics)
+   - [Technology skills](#name)
+   - [Soft skills](#mission--vision)
+   - [Data-Centric Digital Rights](#name)
+   - [Others](#name)
+   - [Ecosystem mapping](#name)
 
 </details>
 
 
-### 1. Soft Skills
+# Introduction
+TechUp offers free capacity-building sessions to anyone interested in learning new skills.
 
-### 2. Technology
 
-### 3. Standards
+# Themes and Topics
 
-### 4. Policy
+## Technology skills
+- Programming languages
+- Distributed ledger technologies
+- Cloud infrastructure
+- Data structures, storage and management
+- Data science
+- Cryptography
+- Encryption
+- DevOps
+- Digital Security & Privacy
+- Accessibility
 
-### 5. Ecosystem Mapping
+## Soft skills
+- Public speaking
+- Leadership
+- Project management
+- Presentations
+- Negotiation techniques
+- Conflict resolution
+- Design thinking
+- Documenting projects
+- Presenting Calls for Proposal
+
+## Data-Centric Digital Rights
+- DCDR Principles
+- Digital Harms
+- Digital Rights
+- UDDR
+- NFDR
+
+## Others
+- Building a career in civil society as a technologist
+- Starting your own civil society organization as a technologist
+- Participating in the technical ecosystem
+- Internet governance
+- Self-Sovereign Identity
+- Open Data
+- Policy making & interpretation
+- Software & data licensing
+- Governing structures
+- Rights & obligations
+- Deontological codes
+
+## Ecosystem mapping
+- Authoritative organizations
+- Open Standards working groups
+- Events
+
+
+

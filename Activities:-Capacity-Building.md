@@ -1,14 +1,11 @@
 <a id="top"></a>
 ![logo](http://TIOF.Click/TUWikiHeader)
 
-
-
 # Table of Contents
 <details>
   <summary>Expand / Collapse </summary>
 
 &nbsp;
-
 1. [Introduction](#introduction)
    - [Definitions](#definitions)
    - [About this document](#about-this-document)
@@ -25,15 +22,55 @@
 
 </details>
 
-
 # Introduction
-TechUp offers free capacity-building sessions to anyone interested in learning new skills.
 
+## Definitions
+This document employs terms related to the [DCDR Advocacy](http://tiof.click/Advocacy) that can be found in the [TIOF terminology](http://tiof.click/Terminology).
+
+<a href="#top">Back to top</a>
+
+## About this document
+TechUp offers capacity building sessions as part of its activities to anyone interested in learning new skills.
+This document gives an overview of the themes and topics that can be covered in these sessions.
+
+This document does not form part of any Engagement Document and may be amended at any time as the needs for TechUp evolve.
+
+<a href="#top">Back to top</a>
+
+## Scope
+This document directly applies to:
+* All TechUp capacity building sessions
+
+<a href="#top">Back to top</a>
+
+# TechUp Capacity Building sessions
+## Proposing a session
+Anyone can participate in TechUp and be a part of the community by sharing knowledge and being part of its mission to encourage the next generation of Rights defenders.
+
+If you are interested in submitting a session proposal:
+* Check the [TechUp Speakers' Guide](http://TIOF.Click/TUGuideSpeaker)
+* [Submit your proposal](http://TIOF.Click/TUSubmissionSpeakerSession)
+* We will soon be in touch with you to explore how to make it happen!
+
+<a href="#top">Back to top</a>
+
+## Proposing a theme or topic
+Should you want to propose a new theme or topic, please message us at: Contact@TheIOFoundation.org.
+
+<a href="#top">Back to top</a>
+
+## Collection of past sessions
+You can access all the recordings from past capacity building sessions in [TechUp's Library](http://TIOF.Click/TULibrary).
+
+ You will also have access to recordings from other activities.
+
+<a href="#top">Back to top</a>
 
 # Themes and Topics
 
 ## Technology skills
 - Programming languages
+- Development frameworks
 - Distributed ledger technologies
 - Cloud infrastructure
 - Data structures, storage and management
@@ -43,6 +80,8 @@ TechUp offers free capacity-building sessions to anyone interested in learning n
 - DevOps
 - Digital Security & Privacy
 - Accessibility
+
+<a href="#top">Back to top</a>
 
 ## Soft skills
 - Public speaking
@@ -55,12 +94,16 @@ TechUp offers free capacity-building sessions to anyone interested in learning n
 - Documenting projects
 - Presenting Calls for Proposal
 
+<a href="#top">Back to top</a>
+
 ## Data-Centric Digital Rights
 - DCDR Principles
 - Digital Harms
 - Digital Rights
 - UDDR
 - NFDR
+
+<a href="#top">Back to top</a>
 
 ## Others
 - Building a career in civil society as a technologist
@@ -75,10 +118,14 @@ TechUp offers free capacity-building sessions to anyone interested in learning n
 - Rights & obligations
 - Deontological codes
 
+<a href="#top">Back to top</a>
+
 ## Ecosystem mapping
 - Authoritative organizations
 - Open Standards working groups
 - Events
+
+<a href="#top">Back to top</a>
 
 
 

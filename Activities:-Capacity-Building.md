@@ -10,15 +10,16 @@
    - [Definitions](#definitions)
    - [About this document](#about-this-document)
    - [Scope](#scope)
-2. [TechUp Capacity Building sessions](#Themes-and-Topics)
-   - [Proposing a session](#name)
-   - [Proposing a theme or topic](#name)
+2. [TechUp Capacity Building sessions](#TechUp-Capacity-Building-sessions)
+   - [Proposing a session](#Proposing-a-session)
+   - [Proposing a theme or topic](#Proposing-a-theme-or-topic)
+   - [TechUp library](#TechUp-library)
 3. [Themes and Topics](#Themes-and-Topics)
-   - [Technology skills](#name)
-   - [Soft skills](#mission--vision)
-   - [Data-Centric Digital Rights](#name)
-   - [Others](#name)
-   - [Ecosystem mapping](#name)
+   - [Technology skills](#Technology-skills)
+   - [Soft skills](#Soft-skills)
+   - [Data-Centric Digital Rights](#Data-Centric-Digital-Rights)
+   - [Others](#Others)
+   - [Ecosystem mapping](#Ecosystem-mapping)
 
 </details>
 
@@ -59,7 +60,7 @@ Should you want to propose a new theme or topic, please message us at: Contact@T
 
 <a href="#top">Back to top</a>
 
-## Collection of past sessions
+## TechUp library
 You can access all the recordings from past capacity building sessions in [TechUp's Library](http://TIOF.Click/TULibrary).
 
  You will also have access to recordings from other activities.
@@ -126,6 +127,4 @@ You can access all the recordings from past capacity building sessions in [TechU
 - Events
 
 <a href="#top">Back to top</a>
-
-
 

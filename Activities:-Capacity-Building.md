@@ -118,6 +118,7 @@ You can access all the recordings from past capacity building sessions in [TechU
 - Governing structures
 - Rights & obligations
 - Deontological codes
+- Business Process Management
 
 <a href="#top">Back to top</a>
 

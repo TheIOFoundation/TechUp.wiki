@@ -79,6 +79,7 @@ You can access all the recordings from past capacity building sessions in [TechU
 - Cryptography
 - Encryption
 - DevOps
+- Artificial Intelligence & Machine Learning
 - Digital Security & Privacy
 - Accessibility
 

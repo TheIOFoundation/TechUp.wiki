@@ -1,26 +1,78 @@
 <a id="top"></a>
-![logo](https://user-images.githubusercontent.com/9198668/103220584-8fe60480-495b-11eb-91c8-80ccb27aef16.png)
+![logo](http://TIOF.Click/TUWikiHeader)
 
-## Please note that this page is a Work in Progress. Sections that are being completed are marked with **[WIP]**. 
 
 # Table of Contents
-1. [About](#about)
+<details>
+  <summary>Expand / Collapse </summary>
+
+&nbsp; 
+1. [Introduction](#introduction)
+   - [Definitions](#definitions)
+   - [About this document](#about-this-document)
+   - [Scope](#scope)
 2. [Concepts](#concepts)
    - [Name](#name)
+   - [Tagline](#tagline)
    - [Mission & Vision](#mission--vision)
    - [Values](#values)
-   - [The advocacy](#the-advocacy)
-   - [TIOF's Principles](#tiofs-principles)
+   - [The Problem](#the-problem)
+   - [Value Proposition](#value-proposition)
+   - [The Solution](#the-solution)
 3. [Contents](#contents)
    - [Descriptions](#descriptions)
    - [Logos](#logos)
    - [Color palette](#color-palette)
    - [QR Codes](#qr-codes)
    - [#Tags](#tags)
-4. [TIOF Projects](#tiof-projects)
+4. [Official Channels](#official-channels)
+   - [Official Website](#Official-Website)
+   - [Summary of links](#Summary-of-links)
+   - [URL Shorteners](#URL-Shorteners)
+   - [Email](#Email)
+   - [Internal Communications](#Internal-Communications)
+   - [Project Repositories](#Project-Repositories)
+   - [Social Media](#Social-Media)
+     - [Templates](#templates)   
+   - [Events](#Events)
+   - [Donations & Crowdfunding](#Donations--Crowdfunding)
+   - [Human Resources](#Human-Resources)
 
-# About
-The Media Kit is a subset of the [Project Identity](https://github.com/TheIOFoundation/TIOF/wiki/Project-Identity) document targeted for the use on Media channels by TIOF members and external parties.
+
+
+
+5. [TIOF Projects](#tiof-projects)
+
+
+</details>
+
+
+# Introduction
+
+## Definitions
+This document employs terms related to the [DCDR Advocacy](http://tiof.click/Advocacy) that can be found in the [TIOF terminology](http://tiof.click/Terminology).
+
+<a href="#top">Back to top</a>
+
+## About this document
+This document defines all the necessary elements that conform TechUp's project identity and their use on media channels, by either TIOF members or external parties. It is a reference document to which all TechUp productions, either for internal or external use, must refer and adhere. For any doubts, please contact [TIOF TU] Team Comms.
+
+A document summarizing TechUp's [Branding Guidelines](https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/%5BTIOF%5D%20Comms%20%5BP%5D%20Branding%20Guidelines%20ENG%20v1.4.pdf) is also available.
+
+This document does not form part of any Engagement Document and may be amended at any time.
+
+<a href="#top">Back to top</a>
+
+## Scope
+This document directly applies to:
+* All [TIOF Members] (https://github.com/TheIOFoundation/TIOF/wiki/Terminology#member)
+
+This document indirectly applies to:
+* All [TIOF Contributors] (https://github.com/TheIOFoundation/TIOF/wiki/Terminology#contributors) that may produce any type of content related to The IO Foundation.
+
+The policies and procedures set out in this document apply to all TIOF Members unless otherwise indicated. They therefore apply to anyone involved in the sharing of productions through any official channel, irrespective of their part-time, fixed-term or casual status.
+
+This document applies within all TIOF spaces, including (although not limited to) management activities, project contributions or events, and also applies when an individual is officially representing the broader community in public spaces. Examples of representing our community include (although not limited to) using an official e-mail address, posting via an official social media account or acting as an appointed representative at an event (online or offline).
 
 <a href="#top">Back to top</a>
 
@@ -28,61 +80,76 @@ The Media Kit is a subset of the [Project Identity](https://github.com/TheIOFoun
 
 ## Name
 The following forms are authorized when referring to The IO Foundation:
+> Please note the capitalization
 
-* The IO Foundation
-* TIOF
+* TechUp
+* Abbreviation: TU
+
+<a href="#top">Back to top</a>
+
+## Tagline
+The following is the official tagline of TechUp:
+
+> Engaging the nextgen community of technologists
 
 <a href="#top">Back to top</a>
 
 ## Mission & Vision
-The following are the official formulations of The IO Foundation's Mission & Vision:
+The following are the official formulations of TechUp's Mission & Vision:
 
-> Mission: To promote, protect and provide solutions for Digital Rights.
+> **Mission:** To engage programmers to embrace their role as next generation of Rights defenders.
 
-> Vision: A world where Human Rights and Digital Rights are one and the same.
+> **Vision:** A world where programmers ensure that digital citizens are protected at all times.
 
 <a href="#top">Back to top</a>
 
 ## Values
-The IO Foundation delivers its mission through the observance of the following values:
+Techup adheres to the same values as The IO Foundation to delivers its mission:
 
-> **Community**: Because upholding Human and Digital Rights is a global endeavor that requires the active participation of everyone.
-> **Accountability:** 
-> **Impact:** Because we recognize the importance of preserving and protecting our own Rights through public awareness by inspiring organizations and individuals to be active agents of change.
+> **Community:** Engaging and enabling the next generation of Rights defenders is a global endeavor that requires the active participation of everyone, from policy makers to digital citizens, businesses and the technologists who will architect and build digital societies.
 
-<a href="#top">Back to top</a>
+> **Accountability:** We recognize the critical importance of operating under procedures and methodologies that are transparent in order to generate the necessary trust in the DCDR principles and the advocacy at large.
 
-## The advocacy
-The IO Foundation's advocacy is labelled as Data-Centric Digital Rights. The following forms are to be used internally in TIOF and highly encouraged when referring to the advocacy:
-* Data-Centric Digital Rights
-* DCDR
+> **Impact:** The project and its activities are designed and implemented only to serve the broader DCDR advocacy and to help, step by step, generate practical outcomes that make technology better and safer transparently for digital citizens.
 
 <a href="#top">Back to top</a>
 
-### Iconography
-While there is currently no agreed-upon iconography for the Data-Centric Digital Rights, The IO Foundation uses the following assets:
-**[WIP]**
+## The Problem
+Governments across the globe implement numerous interventions in the form of policies, many of them directly affecting citizens’ Human and/or Digital Rights.
+Access to these policies is not always straightforward; estimating the global status of Rights even less so. Understanding which policies are implemented and their impact in people’s Rights is crucial not only for the citizens themselves but also for journalists and Rights advocates. Inspired by the need for transparency and accountability, Project Lockdown is committed to providing citizens of the world with the tools they need to stay safe and informed.
 
 <a href="#top">Back to top</a>
 
-## TIOF's Principles
-The following are the official formulations of 3 Principles that The IO Foundation puts forward to guide technologist in their role as NextGen Rights defenders.
+## Value Proposition
+Project Lockdown adopts the following 2 core approaches to deliver its value proposition:
 
-> I Am My Data: 
+* Data collected strictly from official sources
+Project Lockdown identifies official source documents that are originated by governments with the objective of only delivering data that has legal merit.
 
-> End Remedy: 
+Disclaimer: For a number of reasons, some of the current data on the COVID-19 NPIs dataset later was obtained from other sources. This situation is being resolved.
 
-> Rights By Design: 
+* Rights-based core data points
+All core data points are devised based on their potential impact on a clearly defined Human or Digital Right. This unique approach provides insight over the impact of government policies in citizens' Rights.
 
-**[WIP]**
+* Global Rights Index
+Combining official data and Rights-based data points enables Project Lockdown
+
+Disclaimer: The Global Rights Index is a current Goal for Project Lockdown (and thus a Work In Progress)
+
+## The Solution
+Maintaining a neutral and unbiased stance, Project Lockdown provides a detailed account of policies implemented by governments across the globe organized in thematic dataset layers, which respond to relevant crises, critical policies or global trends. 
+
+The data, which is obtained through official government pronouncements, enables the monitoring of the state of Rights worldwide and is made available through a responsive web and mobile mapping interface and an open data API.
+
+Project Lockdown takes a meticulous approach to collecting and synthesizing its data points in order to best serve users by encouraging a community approach that will champion transparency to maximize impact.
+
+The ensemble of the data collected is the foundation of the Global Rights Index, a monitoring indicator that provides a quick understanding of the state of Rights worldwide.
+
+## TIOF Members
+The following is the official information about [the Humans](http://TIOF.Click/Profiles) composing The IO Foundation.
+For all other relevant information on this subject, please refer to the [Summary of Links](https://TIOF.Click/TIOFAboutUs).
 
 <a href="#top">Back to top</a>
-
-### Iconography
-**[WIP]**
-
-<a href="#top">Back to top</a>
-
 
 # Contents
 
@@ -92,7 +159,7 @@ The following are the official definitions to be used when describing or referen
 <a href="#top">Back to top</a>
 
 ### Full version
-The IO Foundation (TIOF) is a global for-impact NGO advocating for Data-Centric Digital Rights. Born from a fundamental concern about the state of Digital Rights in the world, its mission is to promote, _protect and provide solutions for Digital Rights_, thus aiming to bridge technological and humanitarian perspectives. As data becomes an increasingly powerful economic, political, and social force, _programmers are emerging as the next generation of human rights defenders_. There remains, however, a limited international understanding of the impact of technology on Human and Digital Rights. Following its vision of _a world where Human Rights and Digital Rights are one and the same_, TIOF aims to raise awareness of the importance of Digital Rights in collaboration with all stakeholders, from civil society, programmer communities, bodies of governance and corporate.
+The IO Foundation (TIOF) is a global for-impact NGO advocating for Data-Centric Digital Rights. Born from a fundamental concern about the state of Digital Rights in the world, its mission is to promote, _protect and provide solutions for Digital Rights_, thus aiming to bridge technological and humanitarian perspectives. As data becomes an increasingly powerful economic, political, and social force, _programmers are emerging as the next generation of Human and Digital Rights defenders_. There remains, however, a limited international understanding of the impact of technology on Human and Digital Rights. Following its vision of _a world where Human Rights and Digital Rights are one and the same_, TIOF aims to raise awareness of the importance of Digital Rights in collaboration with all stakeholders ranging from civil society, programmer communities, bodies of governance and corporate.
 
 <a href="#top">Back to top</a>
 
@@ -133,7 +200,7 @@ The following are the official logos of The IO Foundation:
 
 |  **Name**  | TIOF Full Logo |  |  |  |
 |----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|
-| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20FC%20T%20HiRes%20ENG%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20FC%20T%20HiRes%20ENG%20v1.6.svg" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20W%20T%20HiRes%20ENG%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20W%20T%20HiRes%20ENG%20v1.6.svg" width ="100px" /> | 
+| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20FC%20T%20HiRes%20ENG%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20FC%20T%20HiRes%20ENG%20v1.6.svg" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20W%20T%20HiRes%20ENG%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Full%20Logo%20TIOF%20W%20T%20HiRes%20ENG%20v1.6.svg" width ="100px" /> | 
 | **Format** | PNG | SVG | PNG | SVG | 
 |  **Code**  |  |  |  |  |
 | **Features** | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / White / Transparent Background / English | Hi Resolution / White / Transparent Background / English |
@@ -142,7 +209,7 @@ The following are the official logos of The IO Foundation:
 
 |  **Name**  | TIOF Hex Logo |  |  |  |
 |----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|
-| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20FC%20T%20HiRes%20XXX%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20FC%20T%20HiRes%20XXX%20v1.6.svg" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20W%20NoT%20HiRes%20XXX%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20W%20T%20HiRes%20XXX%20v1.6.svg" width ="100px" /> | 
+| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20FC%20T%20HiRes%20XXX%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20FC%20T%20HiRes%20XXX%20v1.6.svg" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20W%20NoT%20HiRes%20XXX%20v1.6.png" width ="100px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Logos/%5BTIOF%5D%20Comms%20%5BP%5D%20Hex%20Logo%20TIOF%20W%20T%20HiRes%20XXX%20v1.6.svg" width ="100px" /> | 
 | **Format** | PNG | SVG | PNG | SVG | 
 |  **Code**  |  |  |  |  |
 | **Features** | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / Full Color / Transparent Background / English | Hi Resolution / White / Transparent Background / English | Hi Resolution / White / Transparent Background / English |
@@ -152,13 +219,13 @@ The following are the official logos of The IO Foundation:
 
 
 ## Color palette
-The following are the official colors composiong The IO Foundation's color palette:
+The following are the official colors composing The IO Foundation's color palette:
 
 
 |        **Color**        |**Light gray**|**Dark gray**|**Light blue**|**Dark blue**|**Orange**|
 |----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|-------------------------------|
 |  **Code**  | LG | DG | LB | DB | O |
-| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Light%20gray%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Dark%20gray%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Light%20blue%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Dark%20blue%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Orange%20XXX%20v1.0.png" width ="50px" /> |
+| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Light%20gray%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Dark%20gray%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Light%20blue%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Dark%20blue%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Orange%20XXX%20v1.0.png" width ="50px" /> |
 | **R** | 137 | 78 | 102 | 80 | 247 |
 | **G** | 137 | 80 | 181 | 145 | 149 |
 | **B** | 142 | 86 | 197 | 158 | 82 |
@@ -166,6 +233,8 @@ The following are the official colors composiong The IO Foundation's color palet
 | **S** | 2.2 | 4.9 | 45.0 | 32.8 | 91.2 |
 | **L** | 54.7 | 32.2 | 58.6 | 46.7 | 64.5 |
 | **Hex** | #89898E | #4E5056 | #66B5C5 | #50919F | #F79552 |
+
+**Note:** Due to Google Calendar limitations, the [[TIOF] Public Calendar](https://TIOF.Click/EventsCal) uses their _Graphite_ color coding.
 
 <a href="#top">Back to top</a>
 
@@ -181,136 +250,177 @@ To generate any new QR Codes, please refer to the [QR Codes Reference](https://g
 ## Tags
 The following are the official #Tags used by The IO Foundation in all of its Media Channels (as well as internally):
 
-#TIOF #TheIOFoundation #DCDR #DigitalHarms #DigitalRights #IamMyData #EndRemedy #RightsByDesign
+* #TIOF
+* #TheIOFoundation
+* #DCDR
+* #DigitalHarms 
+* #DigitalRights
+* #IamMyData
+* #EndRemedy
+* #RightsByDesign
 
-Note: Each TIOF project has its own set of #Tags. Please refer to the corresponding project's Media Kit for their #Tags list.
+Note: Each TIOF project has its own set of #Tags. Please refer to the corresponding [project's Media Kit](#tiof-projects) for their #Tags list.
 
 <a href="#top">Back to top</a>
 
 
+# Official Channels
+The following are the official, sanctioned, Media Channels for The IO Foundation. Any other Media Channel not listed here is to be considered not affiliated with TIOF and any opinions expressed are not to be associated with TIOF.
+
+
+## Official Website
+The following is the official website for The IO Foundation:
+
+|  **URL**  | [https://TheIOFoundation.org](https://TheIOFoundation.org) | 
+|----------------|-------------------------------|
+| **Alternative URLs** | [.com](https://TheIOFoundation.com) [.net](https://TheIOFoundation.net) [.eu](https://TheIOFoundation.eu) [.asia](https://TheIOFoundation.asia) |
+| **Short URL** | https://TIOF.Click/TIOFWeb |
+| **Status**  | Active - Planning for a major overhaul | 
+| **Contents** | Publishing of general information about TIOF and its advocacy + Projects Presentation + Publications + Events | 
+| **Usage** | Primary reference to The IO Foundation | 
+
+<a href="#top">Back to top</a>
+
+## Summary of links
+The following is the official summary of links page:
+
+|  **URL**  | [https://TIOF.Click/TIOFAboutUs](https://TIOF.Click/TIOFAboutUs) | 
+|----------------|-------------------------------|
+| **Alternative URLs** | None |
+| **Full URL** | [https://theiofoundation.start.me/aboutus](https://theiofoundation.start.me/aboutus) |
+| **Status**  | Active | 
+| **Contents** | Collection of principal links of information about The IO Foundation such as advocacy, events, Media Kit, Media Channels and others. | 
+| **Usage** | Provide quick access to condensed information in scenarios where quick access to information is relevant. Example: Media quick introduction, Event booths  | 
+
+<a href="#top">Back to top</a>
+
+## URL Shorteners
+The following are the official URL shortener domains used by The IO Foundation:
+
+|  **URL**  | [http://TIOF.Click](http://TIOF.Click) | [http://DoThe.Click](http://DoThe.Click) | 
+|----------------|-------------------------------|-------------------------------|
+| **Alternative URLs** | None | None |
+| **Short URL** | None | None |
+| **Full URL** | None | None |
+| **Status**  | Active | Active |
+| **Usage** | Shorten URLs related to TIOF and its projects | Shorten URLs related to other organizations or projects that TIOF supports | 
+
+<a href="#top">Back to top</a>
+
+## Email
+The following are the official email domains used by The IO Foundation:
+Note: Only email received from these domains are to be considered originated by TIOF or its members.
+
+|  **Domains**  | @TheIOFoundation.org | 
+|----------------|-------------------------------|
+| **Alternative Domains** | None |
+| **Status**  | Active | 
+| **Usage** | Official communications from TIOF members both internally and externally | 
+
+
+The following are the official public email domains used by The IO Foundation:
+
+|  **Email**  | [Contact@TheIOFoundation.org](mailto://Contact@TheIOFoundation.org) | [Media@TheIOFoundation.org](mailto://Media@TheIOFoundation.org) | 
+|----------------|-------------------------------|-------------------------------|
+| **Status**  | Active | Active |
+| **Usage** | Official communications and inquiries | Media related communications and inquiries | 
+
+<a href="#top">Back to top</a>
+
+## Internal Communications
+WIP
+- Email
+- Slack
+
+<a href="#top">Back to top</a>
+
+## Project Repositories
+The following are the official project repositories used by The IO Foundation:
+
+
+|  **Type**  | [TIOF Profile on GH ](http://TIOF.Click/TIOFGitHub) | [TIOF Repository on GH ](http://TIOF.Click/TIOFRepo) | 
+|----------------|-------------------------------|-------------------------------|
+| **Alternative URLs** | None | None |
+| **Short URL** | http://TIOF.Click/TIOFGitHub| http://TIOF.Click/TIOFRepo|
+| **Full URL** | https://github.com/TheIOFoundation/ | https://github.com/TheIOFoundation/TIOF |
+| **Status**  | Active | WIP |
+| **Content**  | Official profile of TIOF in GitHub | Public repository showcasing TIOF's advocacy work |
+| **Usage** | Consolidation of all GH presence for TIOF | Project Management + Community Collaboration + Transparency platform  | 
+
+<a href="#top">Back to top</a>
+
+## Social Media
+The following are the official social media platforms where The IO Foundation has some sort of presence.
+For a full list of all social media (and other platforms) where The IO Foundation has presence, please refer to the [Summary of Links](https://TIOF.Click/TIOFAboutUs).
+
+> Note: For more information on TIOF's position respective to mainstream social media, please consult our [Media Policy](https://github.com/TheIOFoundation/TIOF/wiki/Media-Policy#about-social-media).
+
+|  **Platform**  | LinkedIn | Twitter | Facebook |  Instagram |
+|----------------|-------------------------------|-------------------------------|-------------------------------|-------------------------------|
+| **Short URL** | http://TIOF.Click/TIOFLinkedIn| https://TIOF.Click/TIOFTwitter | http://tiof.click/TIOFFacebook | http://tiof.click/TIOFInstagram |
+| **Full URL** | https://www.linkedin.com/company/the-io-foundation | https://github.com/TheIOFoundation/TIOF | https://twitter.com/TheIOFoundation | https://www.facebook.com/TheI0Foundation/ | https://www.instagram.com/theiofoundation/ |
+| **Status**  | Active | Active | Dormant | Dormant |
+| **Content**  | Updates on Advocacy + Events | PUpdates on Advocacy + Events / Comments not responded | None | None |
+| **Usage** | Postings - Comments not responded | Postings - Comments not responded | Impersonation protection | Impersonation protection | 
+
+<a href="#top">Back to top</a>
+
+
+### Templates
+You can download a number of ready-to-use templates for a number of channels (Social Media and others) here:
+
+- [Channels](http://TIOF.Click/TUChannels) folder of this repository
+- Zip file to download (coming soon)
+
+Licensing: See TechUp licensing. 
+
+<a href="#top">Back to top</a>
+
+## Events
+The following are the official links through which The IO Foundation manages events (organized by TIOF + those it may participate in + recommended):
+
+|  **Platform**  | Events | Public Calendar | Live Events |  Events RSVP|
+|----------------|-------------------------------|-------------------------------|-------------------------------|-------------------------------|
+| **Short URL** | http://TIOF.Click/Events| http://TIOF.Click/EventsCal | https://TIOF.Click/EventsLive | https://TIOF.Click/EventsRSVP |
+| **Status**  | Active | Active | Active | Active |
+| **Content**  | Events listing | Events calendar | Events access | TIOF Events RSVP |
+| **Usage** | Communicate events from TIOF and those it participates in | Public events calendar that can be added | Access to the current running event | RSVP for TIOF events | 
+
+<a href="#top">Back to top</a>
+
+
+## Donations & Crowdfunding
+The following are some of the platforms where The IO Foundation has official presence. A selected list of Goals is made available to invite the broader community to participate and support. For more information, explore TIOF's [CrowdShape](https://github.com/TheIOFoundation/CrowdShape) initiative. [WIP]
+
+For a full list of all crowdfunding platforms where The IO Foundation has presence, please refer to the [Summary of Links](https://TIOF.Click/TIOFAboutUs).
+
+Currently, The IO Foundation accepts financial donations on both Fiat and Cryptocurrencies.
+
+|  **Platform**  | TIOF Donation Page | GitHub Sponsors | Open Collective |  Patreon |
+|----------------|-------------------------------|-------------------------------|-------------------------------|-------------------------------|
+| **Short URL** | https://TIOF.Click/Donate | http://TIOF.Click/TIOFGHSponsors | http://TIOF.Click/TIOFOpenCollective | http://TIOF.Click/TIOFPatreon |
+| **Full URL** | https://TheIOFoundation.org/Donate/ | https://GitHub.com/TheIOFoundation/TIOF | https://OpenCollective.com/TheIOFoundation | https://www.Patreon.com/TheIOFoundation | 
+| **Status**  | Active | Active | WIP | WIP |
+| **Content**  | General Donations | Goals | Goals | Goals |
+| **Usage** | Facilitate donations to TIOF global | List Goals for support | List Goals for support | List Goals for support | 
+
+<a href="#top">Back to top</a>
+
+## Human Resources
+
+WIP
+
+<a href="#top">Back to top</a>
 
 # TIOF Projects
 The following is a list of TIOF's projects and a quick link to their corresponding Media Kit.
 
 | UDDR | TechUp | Project Lockdown | BHR in Tech |
 |----------------|-------------------------------|-----------------------------|-------------------------------|
-| <img src="https://github.com/TheIOFoundation/UDDR/raw/main/Project%20Identity/Logos/%5BTIOF%20UDDR%5D%20Comms%20%5BP%5D%20Logo%20FC%20NoT%20HiRes%20XXX%20v1.0.png" width ="75x" /> | <img src="https://github.com/TheIOFoundation/TechUp/raw/main/Project%20Identity/Logos/%5BTIOF%20TU%5D%20Comms%20%5BP%5D%20U%20Logo%20FC%20NoT%20HiRes%20XXX%20v1.0.png" width ="75px" /> | <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Logos/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Lock%20Logo%20LM%20NoT%20HiRes%20XXX%20v1.0.png" width ="75x" /> | <img src="https://github.com/TheIOFoundation/BiT/raw/main/Project%20Identity/Logos/%5BTIOF%20BiT%5D%20Comms%20%5BP%5D%20Logo%20FC%20NoT%20HiRes%20XXX%20v1.0.png" width ="75x" /> | 
+| <img src="https://github.com/TheIOFoundation/UDDR/raw/master/Project%20Identity/Logos/%5BTIOF%20UDDR%5D%20Comms%20%5BP%5D%20Logo%20FC%20NoT%20HiRes%20XXX%20v1.0.png" width ="75x" /> | <img src="https://github.com/TheIOFoundation/TechUp/raw/master/Project%20Identity/Logos/%5BTIOF%20TU%5D%20Comms%20%5BP%5D%20U%20Logo%20FC%20NoT%20HiRes%20XXX%20v1.0.png" width ="75px" /> | <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Logos/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Lock%20Logo%20LM%20NoT%20HiRes%20XXX%20v1.0.png" width ="75x" /> | <img src="https://github.com/TheIOFoundation/BiT/raw/master/Project%20Identity/Logos/%5BTIOF%20BiT%5D%20Comms%20%5BP%5D%20Logo%20FC%20NoT%20HiRes%20XXX%20v1.0.png" width ="75x" /> | 
 | [Media Kit](https://github.com/TheIOFoundation/UDDR/wiki/Media-Kit) | [Media Kit](https://github.com/TheIOFoundation/TechUp/wiki/Media-Kit) | [Media Kit](https://github.com/TheIOFoundation/ProjectLockdown/wiki/Media-Kit) |  [Media Kit](https://github.com/TheIOFoundation/BiT/wiki/Media-Kit) | 
 
 
 <a href="#top">Back to top</a>
-
----
-
-
-
-
-
-
-# Descriptions
-
-## Full version
-
-
-## Mini 1
-
-
-## Mini 2
-
-
-## Mini 3
-
-
-## Mini 4
-
-
-## X < 160 characters
-
-
-## Micro
-
-
-TIOF 
-
-
-TIOF Team: See Canva folders for edits.
-
-
-
-# Logos
-
-
-
-## TIOF Color
-
-
-
-
-## TIOF B&W
-
-
-
-
-## QR Codes
-
-
-To generate any new QR Codes, please refer to the [QR Codes Reference](https://github.com/TheIOFoundation/TIOF/wiki/Project-Identity#qr-codes)
-
-
-## TIOF Principles
-
-
-
-
-# Tags
-
-
-## TIOF
-#TIOF #DCDR #DigitalRights #IamMyData #EndRemedy #RightsByDesign
-
-
-
-List all projects + Link here
-
-
-
-## Universal Declaration of Digital Rights (UDDR)
-
-
-
-## TechUp (TU)
-
-
-## BHR in Tech (BiT)
-
-
-
-## Project Lockdown (PLD)
-
-
-
-
-
-
-
-Programmers are the next generation of Human and Digital Rights defenders.
-But how do we engage them in a meaningful and effective way? How can we bring together the tech community to become the agents of change that digital societies need right now?
-Join us for our monthly TechUp event to make your personal impact in technology.
-Whether you’re in the world (Asia + Pacific, Africa + Europe or the Americas), you will  participate in featured civic tech initiatives, boost your technical & soft skills, get the chance to meet and hear from global speakers as well as engage in the latest global conversations on technology and its impact on Human and Digital Rights.
-All within a 48-hour tech-a-thon!
-Get ready to engage in a sprint on brainstorming solutions while building opportunities to network with a global community of potential collaborators
-Date: 20th — 21st Mar 2021
-Location: Online (Airmeet)
-Register at: https://TIOF.Click/EventsRSVP
-Check out all events from The IO Foundation
-https://TIOF.Click/EventsCal
-Get involved
-Do you run an open source project that focuses on making better and safer tech for people?
-Do you need help with projects or assignments?
-Do you want to support the global open source community?
-Would you like be a speaker?
-Reach out to us and let’s explore how to make it happen!
-
-
 
 ---

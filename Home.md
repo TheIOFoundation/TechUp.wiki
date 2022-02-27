@@ -1,4 +1,7 @@
 <a id="top"></a>
 ![logo](http://TIOF.Click/TUWikiHeader)
 
-# ALL THE INFORMATION FOR THE TECHUP INITIATIVE CAN BE FOUND HERE: https://TIOF.Click/TUDocs
+<center>
+# [FIND ALL THE INFORMATION ABOUT THE TECHUP INITIATIVE IN THE DOCUMENTATION SITE](https://TIOF.Click/TUDocs)
+
+</center>
